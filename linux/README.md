@@ -16,6 +16,7 @@
 - [Neovim](#neovim)
 - [mise](#mise)
 - [lazygit](#lazygit)
+- [hunk](#hunk)
 - [GitHub CLI](#github-cli)
 
 ### CLI Tools
@@ -167,6 +168,26 @@ mise activate fish | source
 
 ```bash
 sudo pacman -S lazygit
+```
+
+### hunk
+
+[hunk](https://github.com/modem-dev/hunk) is a terminal diff viewer for reviewing changesets.
+
+Installed via mise (`hunk = "latest"` in `~/.config/mise/config.toml`):
+
+```bash
+mise use -g hunk@latest
+```
+
+Config: `~/.config/hunk/config.toml` (managed via `stow hunk`). Uses the terminal's own colors (`theme = "terminal"`) and wraps long lines.
+
+Usage:
+
+```bash
+hunk diff            # review working tree changes
+hunk diff --staged   # review staged changes
+hunk show            # review the last commit
 ```
 
 ### GitHub CLI
